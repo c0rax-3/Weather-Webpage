@@ -1,14 +1,13 @@
 import { NetworkError } from "../utils/error.js";
 
 export class ApiFetch {
-  constructor(apiKey) {
-    this.apiKey = apiKey;
+  constructor() {
     this.baseURL =
       "https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services";
   }
 
   getForecastDates(location, startDate, endDate) {
-    const url = `${this.baseURL}/timeline/${location}/${startDate}/${endDate}?key=${this.apiKey}`;
+    const url = `${this.baseURL}/timeline/${location}/${startDate}/${endDate}`;
     return fetch(url)
       .then((response) => {
         if (!response.ok) {
