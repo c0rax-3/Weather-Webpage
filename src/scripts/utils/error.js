@@ -10,10 +10,10 @@ class NetworkError extends Error {
       return "";
     }
     if (this.errorStatus === 404) {
-      return "Location Not Found: Please make sure you have inputed correctly";
+      return "Location Not Found: No location was found for this query";
     }
     if (this.errorStatus === 400) {
-      return "Bad Request: Please make sure you have inputed the correct syntax";
+      return "Invalid Request: Please make sure you have inputed a valid location";
     }
     if (this.errorStatus === 408) {
       return "Timed Out: Please check your connection";
