@@ -35,7 +35,6 @@ export class ApiFetch {
               precipprob: day.precipprob,
               windspeed: day.windspeed,
               conditions: day.conditions,
-              description: day.description,
               icon: day.icon,
               hours: day.hours?.map((hour) => {
                 return {

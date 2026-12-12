@@ -6,7 +6,6 @@ const tempmin = document.querySelector(".tempmin");
 const temp = document.querySelector(".temp");
 const humidity = document.querySelector(".humidity");
 const conditions = document.querySelector(".conditions");
-const description = document.querySelector(".description");
 const precipChartElement = document.querySelector(".precipChart")
 const weatherIconElement = document.querySelector(".weatherIcon")
 const locationRetrieved = document.querySelector(".locationRetrieved");
