@@ -53,7 +53,6 @@ function showDayData(weatherData, dayIndex) {
   temp.textContent = `Temperature Average: ${fahrenheitToCelcius(day.temp)}`;
   humidity.textContent = `Humidity: ${day.humidity}`;
   conditions.textContent = `Conditions: ${day.conditions}`;
-  description.textContent = `Description: ${day.description}`;
   weatherIconElement.src = `/assets/icons/${day.icon}.svg`
 
   const hourPrecip = day.hours.map((hour) => hour.precip);
