@@ -10,10 +10,10 @@ class NetworkError extends Error {
       return "";
     }
     if (this.errorStatus === 404) {
-      return "Location Not Found: No location was found for this query";
+      return "Website Error: Please try again later";
     }
     if (this.errorStatus === 400) {
-      return "Invalid Request: Please make sure you have inputed a valid location";
+      return "Location Not Found: No location was found for this query";
     }
     if (this.errorStatus === 408) {
       return "Timed Out: Please check your connection";
@@ -21,7 +21,8 @@ class NetworkError extends Error {
     if (this.errorStatus === 429) {
       return "You have reached your request limit for a time period: Please wait and come back later";
     }
-    return `Unknown Error: ${this.errorMsg}`;
+    console.error(`Unknown Error: ${this.errorMsg}`);
+    return "Unknown Error"
   }
 }
 
