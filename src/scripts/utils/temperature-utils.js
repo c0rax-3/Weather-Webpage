@@ -3,4 +3,4 @@ function fahrenheitToCelcius(fahrenheit) {
   return Math.round(celcius * 10) / 10;
 }
 
-export { fahrenheitToCelcius }
+export { fahrenheitToCelcius };

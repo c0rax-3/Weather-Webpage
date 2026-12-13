@@ -1,4 +1,4 @@
-import { showDayData , clearError , displayError} from "./display.js";
+import { showDayData, clearError, displayError } from "./display.js";
 import { validateForecastInput } from "./validation.js";
 import { NetworkError } from "../utils/error.js";
 

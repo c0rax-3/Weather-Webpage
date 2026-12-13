@@ -41,4 +41,4 @@ function validateForecastInput(location, startDate, endDate) {
   };
 }
 
-export { validateForecastInput, };
+export { validateForecastInput };

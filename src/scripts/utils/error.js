@@ -22,7 +22,7 @@ class NetworkError extends Error {
       return "You have reached your request limit for a time period: Please wait and come back later";
     }
     console.error(`Unknown Error: ${this.errorMsg}`);
-    return "Unknown Error"
+    return "Unknown Error";
   }
 }
 
